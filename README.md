@@ -11,10 +11,10 @@
 ## Team
 
 - **Group lead:** Fauziya Nuhu
-- **Member 2:** [Add full name]
-- **Member 3:** [Add full name]
-- **Member 4:** [Add full name]
-- **Member 5:** [Add full name]
+- **Member 2:** Alhassan Nuhu Idris
+- **Member 3:** Aminu Shehu
+- **Member 4:** Fatima Muhammad Alhassan
+- **Member 5:** Ahmed Amin Yahaya
 
 ## How to view
 
