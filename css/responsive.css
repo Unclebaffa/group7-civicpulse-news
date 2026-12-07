@@ -1,1 +1,58 @@
 /* Member 5: Tablet & Mobile Breakpoints */
+
+/* CivicPulse — Member 5: Tablet & Mobile Breakpoints */
+@media (max-width: 960px) {
+  .featured-section {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .news-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .nav-list {
+    gap: 14px 22px;
+  }
+
+  .main-content,
+  .article-wrapper {
+    padding-top: 32px;
+    padding-bottom: 56px;
+  }
+
+  .featured-headline,
+  .article-title {
+    font-size: 26px;
+  }
+
+  .special-report .featured-headline {
+    font-size: 22px;
+  }
+
+  .section-heading,
+  .article-body h2 {
+    font-size: 21px;
+  }
+
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-contact {
+    text-align: left;
+  }
+}
