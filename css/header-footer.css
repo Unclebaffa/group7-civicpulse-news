@@ -1,0 +1,93 @@
+/* CivicPulse — Reusable Header & Footer */
+.site-header {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 16px 24px;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-white);
+}
+
+.logo-mark {
+  width: 14px;
+  height: 14px;
+  background-color: var(--color-crimson);
+  border-radius: 2px;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.nav-list a {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-white);
+  transition: opacity 0.2s ease;
+}
+
+.nav-list a:hover {
+  opacity: 0.82;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.site-footer {
+  background-color: var(--color-navy);
+  color: var(--color-white);
+  padding: 40px 0;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.footer-brand,
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-contact {
+  text-align: right;
+}
+
+.footer-small {
+  font-size: 14px;
+  color: var(--color-text-on-dark-muted);
+}
+
+.footer-contact a {
+  font-size: 14px;
+  color: var(--color-white);
+}
+
+.footer-contact a:hover {
+  text-decoration: underline;
+}
